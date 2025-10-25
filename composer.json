@@ -1,0 +1,17 @@
+{
+    "name": "lenovo/selenium",
+    "autoload": {
+        "psr-4": {
+            "Lenovo\\Selenium\\": "src/"
+        }
+    },
+    "authors": [
+        {
+            "name": "vytran1002",
+            "email": "tranlamdieuvy@gmail.com"
+        }
+    ],
+    "require": {
+        "php-webdriver/webdriver": "^1.15"
+    }
+}
